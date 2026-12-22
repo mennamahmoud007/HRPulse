@@ -5,6 +5,8 @@ The system provides a centralized platform for managing employees, departments, 
 
 The project was developed as part of the NTI Full Stack Web Development training using PHP and Laravel.
 
+*Video Demo:* https://drive.google.com/file/d/1g5H3qT2DhXz7gNW6jwDFejKRQWjT4r95/view?usp=sharing
+
 ---
 
 ## Overview
